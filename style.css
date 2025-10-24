@@ -1,0 +1,139 @@
+/* ----- основне */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+input,
+button {
+  padding: 0;
+}
+
+input,
+button {
+  border: none;
+}
+
+input:focus {
+  outline: 0;
+}
+
+body,
+input[type='text'],
+button {
+  font-family: 'Space Grotesk', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 23px;
+}
+/* ----- */
+
+/* ----- налаштування форми */
+label {
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 2px;
+  color: #21092f;
+}
+
+input[type='text'] {
+  color: #21092f;
+  width: 380px;
+  height: 45px;
+  background: #ffffff;
+  border: 1px solid #dfdee0;
+  border-radius: 8px;
+  margin-top: 9px;
+  padding: 11px 16px 11px 16px;
+}
+
+::placeholder {
+  opacity: 0.25;
+}
+
+button {
+  width: 380px;
+  height: 50px;
+  background: #21092f;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+form {
+  width: 380px;
+  height: 350px;
+  /* margin-right: 230px;
+  margin-left: 130px; */
+  /* margin: 0 auto; */
+}
+
+.card-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  row-gap: 26px;
+}
+
+div.card-details {
+  display: flex;
+  flex-direction: row;
+}
+
+div.card-details input[type='text'] {
+  width: 80px;
+}
+
+div.card-details label[for='cvc'] input[type='text'] {
+  width: 190px;
+}
+/* ----- */
+
+/* ----- налаштування секції */
+section {
+  max-width: 1440px;
+  min-height: 900px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-image: url(./images/bg.svg);
+  background-size: contain;
+  background-position: 0 0;
+  position: relative;
+}
+
+section,
+section::before,
+section::after {
+  background-repeat: no-repeat;
+}
+
+section::before,
+section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(25%, 85%);
+  width: 447px;
+  height: 245px;
+  filter: drop-shadow(0px 39px 60px rgba(0, 0, 0, 0.142481));
+}
+
+section::before {
+  background-image: url(./images/purple-card.svg);
+}
+
+section::after {
+  background-image: url(./images/grey-card.svg);
+  transform: translate(45%, 200%);
+}
+/* ----- */
